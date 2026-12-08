@@ -36,5 +36,5 @@ g++ course.cpp -o Course.exe
 
 Run on Windows:
 ```bash
-Course.exe
+.\Course.exe
 ```
